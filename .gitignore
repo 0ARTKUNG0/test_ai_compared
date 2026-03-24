@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.doc
+*.docx
+*.md
+*.claude
